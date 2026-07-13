@@ -1,0 +1,72 @@
+img{
+ position: absolute;
+}
+
+.butterfly {
+  width: 100px;
+  transition: all 0.3s
+}
+
+#back {
+  left: 0px;
+  top: 0px;
+  width: 1515px;
+  height: 780px;
+}
+
+#bt0 {
+  left:200px;
+  top:230px;
+}
+
+#bt1{
+  left:100px;
+  top:300px;
+}
+
+#bt2{
+  left:500px;
+  top:250px;
+}
+
+.foo {
+  width: 60px;
+  left:500px;
+  top:200px;
+  transition: all 0.3s
+}
+
+#flont {
+  width: 1515px;
+  height: 780px;
+  pointer-events: none;
+}
+
+#f0 {
+  left:1000px;
+  top:340px;
+}
+
+#f1 {
+  left:1050px;
+  top:360px;
+}
+
+#f2 {
+  left:1020px;
+  top:350px;
+}
+
+#message {
+  position: absolute;
+  width: 400px;
+  height: 100px;
+  left: 20px;
+  top: 20px;
+  background-color: rgb(255,255,255,0.3);
+  font-size: 30px;
+  color: red;
+  font-weight: bold;
+  padding: 20px;
+  pointer-events: none;
+}
